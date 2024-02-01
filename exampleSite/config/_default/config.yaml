@@ -2,3 +2,17 @@ title: Example Bots Site
 module:
   imports:
     - path: github.com/faetools/module-bots
+params:
+  ads:
+    - network: google.com
+      publisherID: pub-XXXXXXXXXXXXXXXX
+      relationship: DIRECT
+      type: f08c47fec0942fa0
+    - network: openx.com
+      publisherID: "123456789"
+      relationship: DIRECT
+      type: a6a698e38135d7e9
+    - network: amazon.com
+      publisherID: example-21
+      relationship: DIRECT
+      type: 0a994876e0d831dd
