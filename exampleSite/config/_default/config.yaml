@@ -16,3 +16,11 @@ params:
       publisherID: example-21
       relationship: DIRECT
       type: 0a994876e0d831dd
+  ai:
+    allow:
+      - video
+    block:
+      - text
+      - images
+      - audio
+      - code
