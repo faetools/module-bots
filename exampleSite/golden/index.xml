@@ -7,33 +7,5 @@
 		<generator>Hugo</generator>
 		<language>en</language>
 			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Ads</title>
-				<link>https://example.org/ads.txt</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/ads.txt</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>AI</title>
-				<link>https://example.org/ai.txt</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/ai.txt</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Asset Links</title>
-				<link>https://example.org/.well-known/assetlinks.json</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/.well-known/assetlinks.json</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Not a WordPress site!</title>
-				<link>https://example.org/not-wordpress/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/not-wordpress/</guid>
-				<description>&lt;p&gt;This is not a wordpress site!&lt;/p&gt;</description>
-			</item>
 	</channel>
 </rss>

@@ -2,3 +2,48 @@
 # module-bots
 
 ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen)
+
+<h3 align="center">The files bots ask a Hugo site for</h3>
+
+A Hugo module that writes what crawlers and other bots look for on a site:
+
+- `ads.txt`, the ad networks that may sell the site's advertising space
+- `ai.txt`, what may be used to train AI models
+- `.well-known/assetlinks.json`, which lets the site handle its own addresses
+- `sitemap.xml`, with each page's translations
+- a page that says the site is not a WordPress site, which addresses that bots try on WordPress, such as `/wp-login.php`, redirect to
+
+## Usage
+
+Import the module in the site's configuration. Everything under `params` is optional:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-bots
+params:
+  ads:
+    - network: google.com
+      publisherID: pub-XXXXXXXXXXXXXXXX
+      relationship: DIRECT
+      type: f08c47fec0942fa0
+  ai:
+    allow:
+      - video
+    block:
+      - text
+```
+
+- `ads` has a line of `ads.txt` each. Without any, the file says that no advertising partner is authorized.
+- `ai` allows and blocks kinds of files: `text`, `images`, `audio`, `video` and `code`. Text and code are allowed unless blocked, the others blocked unless allowed. [`data/ai/extensions.yml`](data/ai/extensions.yml) lists the file extensions of each kind.
+
+A page stays out of the sitemap with this in its front matter:
+
+```yaml
+sitemap:
+  filename: ""
+```
+
+## Additional Information
+
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
