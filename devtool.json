@@ -1,13 +1,13 @@
 {
 	"description": "Hugo module that writes ads.txt, ai.txt, asset links and a sitemap, and answers bots that look for WordPress.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261226115944-83435e7a29d0",
+	"devtoolVersion": "v0.0.0-20261227144107-0c6fdc41e34b",
 	"kind": "hugo",
 	"reviewed": "2026-12-27T13:43:19Z",
 	"private": true,
 	"tools": {
 		"gotmplfmt": "v0.5.0",
-		"hugo": "v0.173.1",
+		"hugo": "v0.173.2",
 		"sass": "v2.3.0",
 		"sass-migrator": "v2.7.0"
 	}
