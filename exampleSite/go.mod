@@ -1,6 +1,6 @@
 module github.com/faetools/module-bots/exampleSite
 
-go 1.21.5
+go 1.27
 
 replace github.com/faetools/module-bots => ../
 
