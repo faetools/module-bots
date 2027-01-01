@@ -1,3 +1,3 @@
 module github.com/faetools/module-bots
 
-go 1.21.5
+go 1.27
